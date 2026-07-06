@@ -3,7 +3,7 @@
   margin: (x: 1cm, y: 1cm),
 )
 
-#set document(title: [Mr.~Ayoub Hammal])
+#set document(title: [Ayoub Hammal])
 
 #let myGreen = rgb(0, 90, 33)
 #show title: set align(center)
@@ -38,7 +38,7 @@
 
 I am a 2nd year PhD student in Natural Language Processing and Machine Learning. \
 I am working currently on Large Language Models' alignment and reasoning. \
-I mainly focus on developping test-time adaptation methods. \
+I mainly focus on developing test-time adaptation methods. \
 But my personal interest spans from convex optimization to formal languages.
 
 = Personal Information
@@ -116,21 +116,36 @@ Link: #link("https://deeplearn.irdta.eu/2025/")
 
 == Preprints
 
-#strong[#emph[#smallcaps[Kad]: A Framework for Proxy-based Test-time Alignment with Knapsack Approximation Deferral]] \
+#strong[#emph[Suffix-Constrained Greedy Search Algorithms for Causal Language Models]] \
 #blocked[
   #strong[Ayoub Hammal], Pierre Zweigenbaum and Caio Corro. \
-  Submitted to #strong[EACL] 2026 - European Chapter of the Association for Computational Linguistics. \
-  Paper: #link("https://arxiv.org/abs/2510.27017") \
-  Code: #link("https://github.com/ayoubhammal/knapsack-approximation-deferral")
+  Paper: #link("https://arxiv.org/abs/2603.01243") \
+  Code: #link("https://github.com/ayoubhammal/suffix-constrained-generation")
 ]
 
 == Publications
+
+#strong[#emph[On the Rejection Criterion for Proxy-based Test-time Alignment]] \
+#blocked[
+  #strong[Ayoub Hammal], Pierre Zweigenbaum and Caio Corro. \
+  #strong[ACL] 2026 - Annual Meeting of the Association for Computational Linguistics. \
+  Paper: #link("https://aclanthology.org/2026.acl-short.46/") \
+  Code: #link("https://github.com/ayoubhammal/knapsack-approximation-deferral")
+]
+
+#strong[#emph[#smallcaps[Kad]: A Framework for Proxy-based Test-time Alignment with Knapsack Approximation Deferral]] \
+#blocked[
+  #strong[Ayoub Hammal], Pierre Zweigenbaum and Caio Corro. \
+  #strong[EACL] 2026 - European Chapter of the Association for Computational Linguistics. \
+  Paper: #link("https://aclanthology.org/2026.eacl-long.179/") \
+  Code: #link("https://github.com/ayoubhammal/knapsack-approximation-deferral")
+]
 
 #bblocked[
   #strong[#emph[EuroBERT: Scaling Multilingual Encoders for European Languages]] \
   #blocked[
     Nicolas Boizard, Hippolyte Gisserot-Boukhlef, Duarte Miguel Alves, Andre Martins, #strong[Ayoub Hammal], Caio Corro, Celine Hudelot, Emmanuel Malherbe, Etienne Malaboeuf, Fanny Jourdan, Gabriel Hautreux, Jo#math.accent("a", "~")o Alves, Kevin El Haddad, Manuel Faysse, Maxime Peyrard, Nuno M Guerreiro, Patrick Fernandes, Ricardo Rei and Pierre Colombo. \
-    #strong[COLM] 2025 - Second Conference on Language Modeling. \
+    #strong[COLM] 2025 - Conference on Language Modeling. \
     Paper: #link("https://openreview.net/forum?id=jdOC24msVq")
   ]
 ]
@@ -139,7 +154,7 @@ Link: #link("https://deeplearn.irdta.eu/2025/")
   #strong[#emph[Few-shot domain adaptation for named-entity recognition via joint constrained k-means and subspace selection]] \
   #blocked[
     #strong[Ayoub Hammal], Benno Uthayasooriyar and Caio Corro. \
-    #strong[COLING] 2025 - Proceedings of the 31st International Conference on Computational Linguistics. \
+    #strong[COLING] 2025 - International Conference on Computational Linguistics. \
     Paper: #link("https://aclanthology.org/2025.coling-main.662/") \
     Code: #link("https://github.com/ayoubhammal/ckss4ner")
   ]
@@ -240,9 +255,41 @@ Link: #link("https://deeplearn.irdta.eu/2025/")
   5 months], [#image("./resources/logo-usthb.png", width: 90%)],
 )
 
+= Invited Talks
+
+#grid(
+  columns: (1fr, 3cm),
+  rows: auto,
+  column-gutter: 0.5em,
+  row-gutter: par-spacing,
+  [
+    "Proxy-Based Test-Time Alignment with Knapsack Approximation Deferral" \
+    @ LIPN, RCLN Team
+  ], [01 / 2026],
+)
+ 
+= Teaching
+
+#grid(
+  columns: (1fr, 3cm),
+  rows: auto,
+  column-gutter: 0.5em,
+  row-gutter: par-spacing,
+  [
+    #emph[Object-Oriented Modeling] @ IUT Orsay
+    - UML diagrams and modeling
+    - Design patterns
+  ], [2025 - 2026],
+  [
+    #emph[Development Project Management] @ IUT Orsay
+    - Development of a information system for managing IUT students and student groups according to various constraints.
+  ], [2025 - 2026]
+)
+
+
 = Skills
 
-- Programming and scripting: Python, C/C++, Java, JS, Rust, Lua, Bash...
-- Scientific programming: Numpy, Matplotlib...
-- Deeplearning libraries: Pytorch, Transformers...
-- Distributed computing: Slurm, Jean Zay...
+- #strong[Programming and scripting]: Python, C/C++, Java, JS, Rust, Lua, Bash...
+- #strong[Scientific programming]: Numpy, Pandas, Matplotlib, OpenCL...
+- #strong[Deep learning libraries]: Pytorch, Transformers...
+- #strong[Distributed computing]: Slurm, Jean Zay, Distributed multi-gpu training/inference using DDP/FSDP...

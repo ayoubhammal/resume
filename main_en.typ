@@ -1,20 +1,21 @@
 #set page(
   paper: "a4",
-  margin: (x: 1cm, y: 1cm),
+  margin: (x: 1.0cm, y: 0.7cm),
 )
 
 #set document(title: [Ayoub Hammal])
+#set text(size: 9pt)
 
 #let myGreen = rgb(0, 90, 33)
 #show title: set align(center)
 #show title: set text(weight: "bold", size: 1.5em)
 #let par-spacing = 1em
-#set par(leading: 0.45em, spacing: par-spacing)
+#set par(leading: 0.35em, spacing: par-spacing)
 
-#show heading.where(level: 1): it => block(below: 1em)[
+#show heading.where(level: 1): it => block(above: 0.7em, below: 0.7em)[
   #box(baseline: -0.2em, line(length: 2em, stroke: stroke(paint: myGreen)))~#smallcaps[#text(size: 1.2em, fill: myGreen)[#it.body.text.first()]#it.body.text.slice(1)]~#box(baseline: -0.2em, width: 1fr, line(length: 100%, stroke: stroke(paint: myGreen)))
 ]
-#show heading.where(level: 2): it => block(below: 0.7em)[
+#show heading.where(level: 2): it => block(above: 0.5em, below: 0.5em)[
   \~
   #emph[#it.body]
   \~

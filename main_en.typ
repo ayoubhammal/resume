@@ -37,7 +37,7 @@
 
 = Abstract
 
-I am a 2nd year PhD student in Natural Language Processing and Machine Learning. \
+I am a 3rd year PhD student in Natural Language Processing and Machine Learning. \
 I am working currently on Large Language Models' alignment and reasoning. \
 I mainly focus on developing test-time adaptation methods. \
 But my personal interest spans from convex optimization to formal languages.
@@ -120,6 +120,7 @@ Link: #link("https://deeplearn.irdta.eu/2025/")
 #strong[#emph[Suffix-Constrained Greedy Search Algorithms for Causal Language Models]] \
 #blocked[
   #strong[Ayoub Hammal], Pierre Zweigenbaum and Caio Corro. \
+  #strong[Accepted to EACL 2027] \
   Paper: #link("https://arxiv.org/abs/2603.01243") \
   Code: #link("https://github.com/ayoubhammal/suffix-constrained-generation")
 ]

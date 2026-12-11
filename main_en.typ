@@ -117,6 +117,15 @@ Link: #link("https://deeplearn.irdta.eu/2025/")
 
 == Preprints
 
+#strong[#emph[Who Killed the Refinement Model? Revisiting the Transformer-based Architecture for Sequence Labeling]] \
+#blocked[
+  #strong[Ayoub Hammal], Pierre Zweigenbaum and Caio Corro. \
+  Paper: #link("https://arxiv.org/abs/2612.13892") \
+  Code: #link("https://github.com/ayoubhammal/prediction-refinement")
+]
+
+== Publications
+
 #strong[#emph[Suffix-Constrained Greedy Search Algorithms for Causal Language Models]] \
 #blocked[
   #strong[Ayoub Hammal], Pierre Zweigenbaum and Caio Corro. \
@@ -124,8 +133,6 @@ Link: #link("https://deeplearn.irdta.eu/2025/")
   Paper: #link("https://arxiv.org/abs/2603.01243") \
   Code: #link("https://github.com/ayoubhammal/suffix-constrained-generation")
 ]
-
-== Publications
 
 #strong[#emph[On the Rejection Criterion for Proxy-based Test-time Alignment]] \
 #blocked[
